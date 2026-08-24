@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A7 Admin | Login</title>
+    <link rel="stylesheet" href="../css/admin.css" />
+    <link rel="stylesheet" href="../css/admin-auth.css" />
+  </head>
+  <body class="admin-auth-page">
+    <main class="admin-auth-shell">
+      <section class="admin-auth-card" aria-labelledby="admin-login-title">
+        <div class="admin-auth-brand"><span>A7</span><strong>Admin</strong></div>
+        <p class="admin-kicker">Secure workspace</p>
+        <h1 id="admin-login-title">Welcome back</h1>
+        <p class="admin-muted">Sign in to manage your store.</p>
+        <form id="adminLoginForm" class="admin-auth-form">
+          <label>Username or Email<input type="text" name="email" autocomplete="username" required /></label>
+          <label>Password<input type="password" name="password" autocomplete="current-password" required /></label>
+          <div class="auth-options">
+            <label class="remember-option"><input type="checkbox" name="remember" /> <span>Remember Me</span></label>
+            <a href="#forgot" id="forgotPassword">Forgot Password?</a>
+          </div>
+          <button class="primary-btn" type="submit">Login</button>
+          <p id="adminLoginMessage" class="auth-message" role="alert"></p>
+        </form>
+      </section>
+    </main>
+    <script src="js/admin-auth.js" defer></script>
+  </body>
+</html>

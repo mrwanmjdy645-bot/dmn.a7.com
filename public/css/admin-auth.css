@@ -1,0 +1,17 @@
+.admin-auth-page { min-height: 100vh; display: grid; place-items: center; padding: 24px; background: radial-gradient(circle at top right, rgba(139,92,246,.18), transparent 34%), #0b0b11; }
+.admin-auth-shell { width: min(100%, 440px); }
+.admin-auth-card { background: #12141d; border: 1px solid rgba(255,255,255,.1); border-radius: 22px; padding: 36px; box-shadow: 0 24px 70px rgba(0,0,0,.45); }
+.admin-auth-brand { display: flex; align-items: baseline; gap: 10px; margin-bottom: 34px; }
+.admin-auth-brand span { color: #a78bfa; font-size: 2.4rem; font-weight: 900; }
+.admin-auth-brand strong { color: #f3f4f6; font-size: 1.2rem; }
+.admin-kicker { color: #a78bfa; text-transform: uppercase; letter-spacing: .12em; font-size: .75rem; font-weight: 700; margin: 0 0 8px; }
+.admin-auth-card h1 { margin: 0; font-size: 2rem; }
+.admin-muted { color: #bac3d5; }
+.admin-auth-form { display: grid; gap: 16px; margin-top: 26px; }
+.admin-auth-form label { display: grid; gap: 8px; color: #f3f4f6; font-weight: 600; }
+.admin-auth-form input[type=email], .admin-auth-form input[type=password] { width: 100%; background: #1b1f2b; border: 1px solid rgba(255,255,255,.1); border-radius: 10px; color: #f3f4f6; padding: 12px; outline: none; }
+.auth-options { display: flex; justify-content: space-between; align-items: center; gap: 12px; color: #bac3d5; font-size: .9rem; }
+.remember-option { display: flex !important; grid-template-columns: auto auto; gap: 8px !important; align-items: center; font-weight: 400 !important; }
+.auth-options a { color: #a78bfa; }
+.auth-message { min-height: 24px; color: #fb7185; margin: 0; }
+@media (max-width: 480px) { .admin-auth-card { padding: 26px 20px; } .auth-options { align-items: flex-start; flex-direction: column; } }

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A7 Admin | Dashboard</title>
+    <link rel="stylesheet" href="../css/admin.css" />
+    <link rel="stylesheet" href="../css/admin-dashboard.css" />
+  </head>
+  <body>
+    <div class="admin-shell">
+      <aside class="admin-sidebar">
+        <div class="admin-brand"><span>A7</span><strong>Admin Panel</strong></div>
+        <nav class="admin-menu" aria-label="Admin navigation">
+          <a href="#dashboard" class="active">Dashboard</a><a href="#products">Products</a><a href="#categories">Categories</a><a href="#orders">Orders</a><a href="#customers">Customers</a><a href="#coupons">Coupons</a><a href="#reviews">Reviews</a><a href="#messages">Messages</a><a href="#languages">Languages</a><a href="#currencies">Currencies</a><a href="#payments">Payments</a><a href="#reports">Reports</a><a href="#notifications">Notifications</a><a href="#users">Admin Users</a><a href="#roles">Roles &amp; Permissions</a><a href="#settings">Store Settings</a><a href="#system">System Settings</a>
+        </nav>
+      </aside>
+      <main class="admin-main">
+        <header class="admin-topbar">
+          <div><p class="breadcrumb">Admin / <span id="currentSection">Dashboard</span></p><h1>Dashboard</h1></div>
+          <div class="topbar-actions"><input id="adminSearch" type="search" placeholder="Search..." aria-label="Search" /><span id="adminProfile">Admin</span><button class="primary-btn" type="button" id="adminLogout">Log out</button></div>
+        </header>
+        <section id="dashboard" class="admin-section active"><div class="stats-grid"><article class="stat-card"><span>Revenue</span><strong id="totalRevenue">-</strong></article><article class="stat-card"><span>Orders</span><strong id="totalOrders">-</strong></article><article class="stat-card"><span>Customers</span><strong id="totalCustomers">-</strong></article><article class="stat-card"><span>Products</span><strong id="totalProducts">-</strong></article></div><div class="chart-box"><h2>Sales overview</h2><div class="bars" id="salesChart"></div></div></section>
+        <section id="products" class="admin-section"><div class="section-head-row"><h2>Products</h2><button class="primary-btn" type="button">Add product</button></div><div class="admin-table-wrap"><table><thead><tr><th>Name</th><th>Category</th><th>Price</th><th>Stock</th><th>Status</th></tr></thead><tbody id="adminProductsTable"></tbody></table></div></section>
+        <section id="categories" class="admin-section"><h2>Categories</h2><p class="admin-muted">Manage your product categories.</p></section><section id="orders" class="admin-section"><h2>Orders</h2><p class="admin-muted">Review and process customer orders.</p></section><section id="customers" class="admin-section"><h2>Customers</h2><p class="admin-muted">Customer accounts and activity.</p></section><section id="coupons" class="admin-section"><h2>Coupons</h2><p class="admin-muted">Create and manage discounts.</p></section><section id="reviews" class="admin-section"><h2>Reviews</h2><p class="admin-muted">Moderate product reviews.</p></section><section id="messages" class="admin-section"><h2>Messages</h2><p class="admin-muted">Customer contact messages.</p></section><section id="languages" class="admin-section"><h2>Languages</h2><p class="admin-muted">Store language settings.</p></section><section id="currencies" class="admin-section"><h2>Currencies</h2><p class="admin-muted">Store currency settings.</p></section><section id="payments" class="admin-section"><h2>Payments</h2><p class="admin-muted">Payment providers and transactions.</p></section><section id="reports" class="admin-section"><h2>Reports</h2><p class="admin-muted">Business reports.</p></section><section id="notifications" class="admin-section"><h2>Notifications</h2><p class="admin-muted">Admin notifications.</p></section><section id="users" class="admin-section"><h2>Admin Users</h2><p class="admin-muted">Manage staff accounts.</p></section><section id="roles" class="admin-section"><h2>Roles &amp; Permissions</h2><p class="admin-muted">Control staff access.</p></section><section id="settings" class="admin-section"><h2>Store Settings</h2><p class="admin-muted">Store configuration.</p></section><section id="system" class="admin-section"><h2>System Settings</h2><p class="admin-muted">System configuration.</p></section>
+      </main>
+    </div>
+    <script src="js/admin-dashboard.js" defer></script>
+  </body>
+</html>

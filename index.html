@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A7 | متجر إلكتروني عربي</title>
+    <meta
+      name="description"
+      content="A7 متجر عربي فاخر للمنتجات الإلكترونية والأزياء والمنتجات المميزة."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html" id="adminEntry" aria-label="العودة إلى الصفحة الرئيسية">
+          <span class="brand-mark">A7</span>
+        </a>
+        <nav class="main-nav" aria-label="التنقل الرئيسي">
+          <a href="index.html" class="active">الرئيسية</a>
+          <a href="products.html">المنتجات</a>
+          <a href="index.html#offers">العروض</a>
+          <a href="index.html#contact">تواصل معنا</a>
+        </nav>
+        <div class="nav-tools">
+          <div class="search-box small-search">
+            <input type="search" id="globalSearch" placeholder="ابحث عن منتج" aria-label="بحث" />
+            <button type="button" aria-label="بحث">⌕</button>
+          </div>
+          <a class="login-btn" href="login.html">تسجيل الدخول</a>
+          <a class="cart-btn" href="cart.html" aria-label="سلة المشتريات">
+            <span>🛒</span>
+            <span class="cart-count" id="cartCount">0</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">متجر A7</span>
+            <h1>تجربة تسوق فاخرة تجمع الجودة والهوية.</h1>
+            <p>
+              اكتشف أحدث المنتجات المميزة في عالم التقنية، الأناقة، والملحقات الفاخرة
+              بتصميم عربي أنيق ومجهز لعالم اليوم.
+            </p>
+            <div class="hero-actions">
+              <a class="primary-btn" href="products.html">تصفح المنتجات</a>
+              <a class="secondary-btn" href="#offers">عرض اليوم</a>
+            </div>
+            <ul class="hero-points">
+              <li>شحن سريع</li>
+              <li>استرجاع سهل</li>
+              <li>ضمان الجودة</li>
+            </ul>
+          </div>
+          <div class="hero-visual">
+            <div class="halo-card glass-card">
+              <div class="mini-product">
+                <span class="mini-tag">الأقوى</span>
+                <img
+                  src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=900&q=80"
+                  alt="منتج مميز"
+                />
+              </div>
+              <div class="floating-badge">
+                <strong>خصم 35%</strong>
+                <span>على المجموعات المختارة</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow subtle">منتجات مميزة</span>
+              <h2>الأكثر طلبًا</h2>
+            </div>
+            <a href="products.html" class="inline-link">عرض الكل</a>
+          </div>
+          <div class="product-grid" id="featuredProducts"></div>
+        </div>
+      </section>
+
+      <section class="section offers" id="offers">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow subtle">عروض خاصة</span>
+              <h2>صفقات اليوم</h2>
+            </div>
+          </div>
+          <div class="offer-grid">
+            <article class="offer-card large">
+              <div>
+                <span class="eyebrow">تخفيضات حتى</span>
+                <h3>40% على الأجهزة الرقمية</h3>
+                <p>تجهيز منزلي، سماعات، شاشات، ومستلزمات العمل.</p>
+              </div>
+              <a href="products.html" class="primary-btn">تسوق الآن</a>
+            </article>
+            <article class="offer-card small sale-purple">
+              <span class="eyebrow">العروض السريعة</span>
+              <h3>إضافات أنيقة</h3>
+              <p>خصم 25% على إكسسوارات فاخرة.</p>
+            </article>
+            <article class="offer-card small sale-dark">
+              <span class="eyebrow">اختيار المختصين</span>
+              <h3>تجهيزات العمل</h3>
+              <p>أفضل الأسعار على القيم الأساسية.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow subtle">تسوق حسب</span>
+              <h2>التصنيفات</h2>
+            </div>
+          </div>
+          <div class="category-grid" id="categoriesGrid"></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow subtle">آراء العملاء</span>
+              <h2>ماذا يقول عملاؤنا؟</h2>
+            </div>
+          </div>
+          <div class="testimonial-grid">
+            <article class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>“التجربة كانت سريعة وواضحة، والمنتجات فعلاً فاخرة ومميزة.”</p>
+              <div class="author">
+                <strong>سارة م.</strong>
+                <span>عميلة متكررة</span>
+              </div>
+            </article>
+            <article class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>“واجهة المتجر احترافية جدًا، وأسهل طريقة للبحث عن المنتجات المفضلة.”</p>
+              <div class="author">
+                <strong>محمد خ.</strong>
+                <span>مشتري</span>
+              </div>
+            </article>
+            <article class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>“جودة المنتج والتصميم المعروض يعكس احترافية المتجر بشكل ممتاز.”</p>
+              <div class="author">
+                <strong>ريم أ.</strong>
+                <span>عميلة</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="container contact-grid">
+          <div>
+            <span class="eyebrow subtle">تواصل معنا</span>
+            <h2>نحن هنا لمساعدتك</h2>
+            <p>إذا كان لديك سؤال حول الطلبات أو المنتجات أو الشحن، فلا تتردد في مراسلتنا.</p>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <input type="text" placeholder="الاسم" required />
+            <input type="email" placeholder="البريد الإلكتروني" required />
+            <textarea rows="4" placeholder="رسالتك" required></textarea>
+            <button type="submit" class="primary-btn">إرسال الرسالة</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand footer-brand" href="index.html">
+            <span class="brand-mark">A7</span>
+          </a>
+          <p>متجر عربي عصري يوفر تجربة تسوق فاخرة وسريعة مع منتجات مختارة بعناية.</p>
+        </div>
+        <div>
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="products.html">المنتجات</a></li>
+            <li><a href="cart.html">السلة</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>تواصل</h4>
+          <ul>
+            <li><a href="mailto:hello@a7.store">hello@a7.store</a></li>
+            <li><a href="tel:+966500000000">+966 50 000 0000</a></li>
+            <li><a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">© 2026 جميع الحقوق محفوظة لـ A7</div>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

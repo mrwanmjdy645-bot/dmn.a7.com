@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>المنتجات | A7</title>
+    <meta name="description" content="تصفح منتجات A7 المميزة." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="/"><span class="brand-mark">A7</span></a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="/">الرئيسية</a>
+          <a href="/products.html" class="active">المنتجات</a>
+          <a href="/#offers">العروض</a>
+          <a href="/#contact">تواصل معنا</a>
+        </nav>
+        <div class="nav-tools">
+          <div class="search-box">
+            <input id="globalSearch" type="search" placeholder="ابحث عن منتج" aria-label="Search" />
+            <button type="button">⌕</button>
+          </div>
+          <select class="language-switch" id="langToggle" aria-label="Language"></select>
+          <button class="currency-switch" type="button" id="currencyToggle">SAR</button>
+          <a class="login-btn" href="/login.html">تسجيل الدخول</a>
+          <a class="cart-btn" href="/cart.html">🛒<span class="cart-count">0</span></a>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <div class="container">
+        <div class="page-header">
+          <span class="eyebrow subtle">مجموعة مختارة</span>
+          <h1>كل المنتجات</h1>
+        </div>
+
+        <section class="product-toolbar card-box">
+          <div class="toolbar-row">
+            <div class="toolbar-group">
+              <label for="productSearch">البحث</label>
+              <input id="productSearch" type="search" placeholder="ابحث عن منتج أو تصنيف" />
+            </div>
+            <div class="toolbar-group">
+              <label for="categoryFilter">التصنيف</label>
+              <select id="categoryFilter">
+                <option value="all">الكل</option>
+              </select>
+            </div>
+            <div class="toolbar-group">
+              <label for="sortBy">الترتيب</label>
+              <select id="sortBy">
+                <option value="featured">المميزة</option>
+                <option value="price-low">السعر: الأقل أولاً</option>
+                <option value="price-high">السعر: الأعلى أولاً</option>
+                <option value="newest">الأحدث</option>
+                <option value="popular">الأكثر مبيعًا</option>
+              </select>
+            </div>
+          </div>
+        </section>
+
+        <div class="product-grid" id="productsGrid"></div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand footer-brand" href="/"><span class="brand-mark">A7</span></a>
+          <p>متجر عربي فاخر يقدّم تجربة تسوق احترافية وسريعة.</p>
+        </div>
+        <div>
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="/">الرئيسية</a></li>
+            <li><a href="/products.html">المنتجات</a></li>
+            <li><a href="/cart.html">السلة</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>تواصل</h4>
+          <ul>
+            <li><a href="mailto:hello@a7.store">hello@a7.store</a></li>
+            <li><a href="tel:+966500000000">+966 50 000 0000</a></li>
+            <li><a href="https://instagram.com">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom"><div class="container">© 2026 A7. جميع الحقوق محفوظة.</div></div>
+    </footer>
+
+    <script src="js/app.js" defer></script>
+  </body>
+</html>

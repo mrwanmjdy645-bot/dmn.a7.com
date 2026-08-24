@@ -1,0 +1,33 @@
+{
+  "name": "a7-store",
+  "version": "1.0.0",
+  "description": "A7 ecommerce platform with admin panel, API and database",
+  "main": "backend/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "node backend/server.js",
+    "start": "node backend/server.js",
+    "seed": "node backend/scripts/seed.js"
+  },
+  "keywords": [
+    "ecommerce",
+    "node",
+    "express",
+    "sqlite",
+    "admin"
+  ],
+  "author": "A7 Team",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.7.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.4.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.0.0",
+    "uuid": "^11.0.0"
+  }
+}

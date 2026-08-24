@@ -1,0 +1,11 @@
+.admin-main { background: #0b0b11; }
+.admin-topbar { border-bottom: 1px solid var(--line); padding-bottom: 20px; }
+.breadcrumb { color: var(--muted); margin: 0 0 4px; font-size: .82rem; }
+.breadcrumb span { color: var(--purple-soft); }
+.topbar-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.topbar-actions input { width: min(220px, 34vw); background: var(--panel-light); border: 1px solid var(--line); border-radius: 10px; color: var(--text); padding: 10px 12px; }
+#adminProfile { color: var(--muted); }
+.admin-section { min-height: 340px; }
+.admin-section h2 { margin-top: 0; }
+.admin-muted { color: var(--muted); }
+@media (max-width: 560px) { .topbar-actions { width: 100%; } .topbar-actions input { width: 100%; } }

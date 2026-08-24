@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الدفع | A7</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="/"><span class="brand-mark">A7</span></a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="/">الرئيسية</a>
+          <a href="/products.html">المنتجات</a>
+          <a href="/#offers">العروض</a>
+          <a href="/#contact">تواصل معنا</a>
+        </nav>
+        <div class="nav-tools">
+          <div class="search-box">
+            <input id="globalSearch" type="search" placeholder="ابحث عن منتج" aria-label="Search" />
+            <button type="button">⌕</button>
+          </div>
+          <select class="language-switch" id="langToggle" aria-label="Language"></select>
+          <button class="currency-switch" type="button" id="currencyToggle">SAR</button>
+          <a class="login-btn" href="/login.html">تسجيل الدخول</a>
+          <a class="cart-btn" href="/cart.html">🛒<span class="cart-count">0</span></a>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <div class="container checkout-layout">
+        <section class="card-box checkout-panel">
+          <div class="section-head compact-head">
+            <div>
+              <span class="eyebrow subtle">الدفع</span>
+              <h1>إتمام الطلب</h1>
+            </div>
+          </div>
+          <form id="checkoutForm" class="checkout-form">
+            <div class="form-grid">
+              <label>الاسم الكامل<input type="text" name="fullName" required /></label>
+              <label>البريد الإلكتروني<input type="email" name="email" required /></label>
+              <label>رقم الجوال<input type="tel" name="phone" required /></label>
+              <label>المدينة<input type="text" name="city" required /></label>
+              <label class="full-width">عنوان التوصيل<textarea name="address" rows="3" required></textarea></label>
+            </div>
+
+            <div class="payment-box">
+              <h3>طريقة الدفع</h3>
+              <label class="radio-option"><input type="radio" name="paymentMethod" value="cash" checked /> <span>الدفع عند الاستلام</span></label>
+              <label class="radio-option"><input type="radio" name="paymentMethod" value="card" /> <span>بطاقة ائتمانية / Mada</span></label>
+              <p class="muted-note">هذا النموذج جاهز للربط بوابة دفع حقيقية في الإنتاج مثل Stripe أو Tap أو MyFatoorah.</p>
+            </div>
+
+            <button type="submit" class="primary-btn full-width">تأكيد الطلب</button>
+          </form>
+        </section>
+
+        <aside class="card-box checkout-summary">
+          <h2>ملخص الطلب</h2>
+          <div id="checkoutItems" class="checkout-items"></div>
+          <div class="summary-row"><span>قيمة المنتجات</span><strong id="checkoutSubtotal">0 ر.س</strong></div>
+          <div class="summary-row"><span>الخصم</span><strong id="checkoutDiscount">0 ر.س</strong></div>
+          <div class="summary-row total-row"><span>الإجمالي النهائي</span><strong id="checkoutTotal">0 ر.س</strong></div>
+        </aside>
+      </div>
+    </main>
+
+    <script src="js/app.js" defer></script>
+  </body>
+</html>

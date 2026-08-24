@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>حسابي | A7</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="/"><span class="brand-mark">A7</span></a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="/">الرئيسية</a>
+          <a href="/products.html">المنتجات</a>
+          <a href="/#offers">العروض</a>
+          <a href="/#contact">تواصل معنا</a>
+        </nav>
+        <div class="nav-tools">
+          <select class="language-switch" id="langToggle" aria-label="Language"></select>
+          <button class="currency-switch" type="button" id="currencyToggle">SAR</button>
+          <a class="login-btn" href="/login.html">تسجيل الدخول</a>
+          <a class="cart-btn" href="/cart.html">🛒<span class="cart-count">0</span></a>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-main auth-page">
+      <div class="container auth-shell wide-shell">
+        <section class="auth-box card-box">
+          <div class="auth-header">
+            <span class="eyebrow subtle">إنشاء حساب</span>
+            <h1>حساب جديد</h1>
+          </div>
+          <form id="registerForm" class="auth-form two-column">
+            <label>الاسم الأول<input type="text" name="firstName" required /></label>
+            <label>اسم العائلة<input type="text" name="lastName" required /></label>
+            <label class="full-width">البريد الإلكتروني<input type="email" name="email" required /></label>
+            <label class="full-width">كلمة المرور<input type="password" name="password" required /></label>
+            <button type="submit" class="primary-btn full-width">إنشاء الحساب</button>
+          </form>
+        </section>
+
+        <section class="account-panel card-box">
+          <div class="auth-header">
+            <span class="eyebrow subtle">ملفي الشخصي</span>
+            <h2>حساب العميل</h2>
+          </div>
+          <div class="account-tabs">
+            <button class="tab-btn active" data-tab="orders">الطلبات</button>
+            <button class="tab-btn" data-tab="favorites">المفضلة</button>
+            <button class="tab-btn" data-tab="status">حالة الطلب</button>
+          </div>
+          <div class="tab-panel active" id="panel-orders"><div id="customerOrders" class="history-list"></div></div>
+          <div class="tab-panel" id="panel-favorites"><div id="favoriteProducts" class="history-list"></div></div>
+          <div class="tab-panel" id="panel-status"><div id="orderStatusList" class="status-list"></div></div>
+          <button id="logoutBtn" class="secondary-btn full-width">تسجيل الخروج</button>
+        </section>
+      </div>
+    </main>
+
+    <script src="js/app.js" defer></script>
+  </body>
+</html>

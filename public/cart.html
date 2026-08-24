@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>السلة | A7</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="/"><span class="brand-mark">A7</span></a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="/">الرئيسية</a>
+          <a href="/products.html">المنتجات</a>
+          <a href="/#offers">العروض</a>
+          <a href="/#contact">تواصل معنا</a>
+        </nav>
+        <div class="nav-tools">
+          <div class="search-box">
+            <input id="globalSearch" type="search" placeholder="ابحث عن منتج" aria-label="Search" />
+            <button type="button">⌕</button>
+          </div>
+          <select class="language-switch" id="langToggle" aria-label="Language"></select>
+          <button class="currency-switch" type="button" id="currencyToggle">SAR</button>
+          <a class="login-btn" href="/login.html">تسجيل الدخول</a>
+          <a class="cart-btn" href="/cart.html">🛒<span class="cart-count">0</span></a>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <div class="container cart-layout">
+        <section class="card-box cart-panel">
+          <div class="section-head compact-head">
+            <div>
+              <span class="eyebrow subtle">السلة</span>
+              <h1>منتجاتك</h1>
+            </div>
+          </div>
+          <div id="cartItems"></div>
+        </section>
+
+        <aside class="card-box cart-summary">
+          <h2>ملخص الطلب</h2>
+          <div class="summary-row"><span>المجموع</span><strong id="subtotalValue">0 ر.س</strong></div>
+          <div class="summary-row"><span>الخصم</span><strong id="discountValue">0 ر.س</strong></div>
+          <div class="coupon-box">
+            <label for="couponInput">كوبون الخصم</label>
+            <div class="coupon-input-row">
+              <input id="couponInput" type="text" placeholder="أدخل الرمز" />
+              <button type="button" id="applyCouponBtn" class="secondary-btn">تطبيق</button>
+            </div>
+          </div>
+          <div class="summary-row total-row"><span>الإجمالي النهائي</span><strong id="totalValue">0 ر.س</strong></div>
+          <a href="/checkout.html" class="primary-btn full-width">الانتقال للدفع</a>
+        </aside>
+      </div>
+    </main>
+
+    <script src="js/app.js" defer></script>
+  </body>
+</html>
